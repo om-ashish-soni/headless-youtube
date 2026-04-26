@@ -1,0 +1,56 @@
+{
+  "name": "headless-youtube",
+  "version": "1.0.0",
+  "description": "Read YouTube Shorts and videos from your terminal. Chrome CDP, youtubei JSON intercept. Tech videos only. Anti-doom-scroll caps. Zero API keys. Zero mutations. Read-only by design.",
+  "main": "dist/index.js",
+  "bin": {
+    "headless-youtube": "./bin/headless-youtube.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node dist/index.js",
+    "test": "node dist/index.js --help"
+  },
+  "keywords": [
+    "youtube",
+    "shorts",
+    "cdp",
+    "chrome-devtools-protocol",
+    "chrome",
+    "puppeteer-core",
+    "innertube",
+    "youtubei",
+    "read-only",
+    "feed-reader",
+    "tech",
+    "doom-scroll",
+    "scraper",
+    "headless",
+    "cli",
+    "terminal",
+    "ai-agent",
+    "no-api-key"
+  ],
+  "author": "om-ashish-soni",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/om-ashish-soni/headless-youtube.git"
+  },
+  "homepage": "https://github.com/om-ashish-soni/headless-youtube#readme",
+  "bugs": {
+    "url": "https://github.com/om-ashish-soni/headless-youtube/issues"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
